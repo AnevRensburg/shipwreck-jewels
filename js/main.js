@@ -21,7 +21,8 @@
   // Header
   const nav = [
     ["index.html", "Home", "home"], ["rings.html", "Rings", "rings"],
-    ["shipping.html", "Shipping & FAQ", "shipping"], ["brand.html", "Our Brand", "brand"]
+    ["shipping.html", "Shipping & FAQ", "shipping"]
+    // ["brand.html", "Our Brand", "brand"]  // hidden for now: brand book is private to Ané
   ];
   const header = document.getElementById("site-header");
   if (header) {
@@ -69,7 +70,6 @@
             <li><a href="shipping.html">Shipping</a></li>
             <li><a href="shipping.html#care">Ring care</a></li>
             <li><a href="shipping.html#faq">FAQ</a></li>
-            <li><a href="brand.html">Our brand</a></li>
           </ul></div>
         </div>
         <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · South Africa · shipwreckjewels.co.za</p>

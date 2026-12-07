@@ -3,7 +3,7 @@
 Pre-launch website for **Shipwreck Jewels**: waterproof, tarnish-free 18K gold PVD flower rings for South Africa. Plain HTML/CSS/JS, no build step, hosted free on GitHub Pages.
 
 - **Live:** https://anevrensburg.github.io/shipwreck-jewels/
-- **Brand book (public):** https://anevrensburg.github.io/shipwreck-jewels/brand.html
+- **Brand book (hidden, not linked from the site):** https://anevrensburg.github.io/shipwreck-jewels/brand.html. To show it again, uncomment the "Our Brand" line in `js/main.js`.
 - **Future domain:** shipwreckjewels.co.za (not bought yet)
 
 ## Pages

@@ -38,6 +38,25 @@ A big open sky where you can just breathe, just be, move and dance. Young, alive
 - Never one person alone posing like a model or influencer
 - Matching rings are friendship rings: one for you, one for her
 
+## Our world
+
+### Yes: the things that belong in our world
+
+- Wild animals and horseback riding
+- Crabs on the shore
+- Hot air balloons
+- The moon and the sun
+- Snow, surfing and waterfalls
+- Sunscreen (the only "product" we're fine seeing)
+- A coconut is OK too 🥥
+
+### No: what we're against
+
+- **Makeup**
+- **Eating**
+- **Drinking**
+- **Suitcases**
+
 ## Our market
 
 Our people live for:
@@ -138,12 +157,21 @@ Like a friend shouting "come in, the water's amazing!" Warm, excited, a little c
 - "Date-night ready" or anything centred on boyfriends
 - "Rosé o'clock", cocktails, "cheat day" or anything about drinking or food
 - Anything copied from another brand.
+- Anything about makeup, eating, drinking or packing suitcases.
 
 ## Photography and video
 
 **Rule #1: outdoors only.** If you can see a ceiling, reshoot.
 
-- Hands in motion: splashing, holding a paddle, gripping a boat rail, high-fiving
+**Rule #2: completely natural.** No objects in the shot: just people, nature and the jewellery.
+
+**Rule #3: it's not about the jewellery.** The picture should make you feel like you're in nature. The rings are a quiet detail you notice second.
+
+**Rule #4: pure happiness.** Not about showing off an outfit, a body or sunglasses.
+
+The website follows this too: lead with people in nature, never with styled product flat-lays.
+
+- Hands in motion: splashing, holding hands, high-fiving, reaching for the sky
 - Groups of 2–4 girlfriends moving together: jumping, cartwheels, handstands, dancing, holding hands, laughing
 - Never a single girl posing like a model or influencer
 - Big open blue skies with lots of space to breathe
@@ -151,22 +179,25 @@ Like a friend shouting "come in, the water's amazing!" Warm, excited, a little c
 - Golden hour and bright midday sea light; turquoise water behind gold
 - Locations: anywhere outdoors: beaches, rock pools, waterfalls, lakes, mountain summits, boats, SUP boards, flower fields, snow, canyons, desert, sunset lookouts
 - Video first: short vertical clips (5–15 s) for Reels/TikTok, slow-motion water
-- Product close-ups: still outdoors (on a rock, in sand, on a wet hand)
+- Ring close-ups only on real hands in nature (wet hand in a lake, hand in the sand), never styled or flat-lay
+- No props: no drinks, food, suitcases, makeup, sunglasses or outfit-focused shots
 - Never use supplier photos or other brands' photos or videos
 
 ### Shot list for the first shoot
 
 - [ ] Three friends jumping off a boat or jetty, rings visible on landing shot
-- [ ] Close-up: ring on a wet hand holding a paddle
+- [ ] Close-up: ring on a wet hand trailing in a lake
 - [ ] Group "hands in" with every colour ring
 - [ ] Sunset on a hill, two friends, rings catching the light
-- [ ] Ring sitting on a rock in a rock pool (product shot)
 - [ ] Waterfall hike, hand on a rock
 - [ ] Slow-mo hand dragging through water from a SUP
 - [ ] Girls doing cartwheels/handstands on a beach or grass field
 - [ ] Friends hugging at a sunset lookout, hands with rings in front
 - [ ] Lying in a flower field, hands together (top-down)
 - [ ] Paddleboards from above
+- [ ] Horseback ride along a beach or through a field
+- [ ] Girls watching a hot air balloon or moonrise together
+- [ ] Snow day: friends throwing snow, rings on cold hands
 
 ## Mood board
 
@@ -243,5 +274,6 @@ Add more pins here as the board grows.
 
 ## Changelog
 
+- **7 Dec 2026**: Added our world (yes: wild animals, horses, crabs, hot air balloons, moon, sun, snow, surfing, waterfalls, sunscreen, coconut; no: makeup, eating, drinking, suitcases) and photo rules 2–4 (natural, not about the jewellery, pure happiness).
 - **7 Dec 2026**: Added the feeling (free), who it's for (girlfriends together), places (outdoors anywhere, not only tropical), what we're not (hook-up culture, alcohol, food obsession, unhealthy habits) and the new mood-board notes.
 - **7 Dec 2026**: First version of the brand book.

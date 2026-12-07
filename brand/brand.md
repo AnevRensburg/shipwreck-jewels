@@ -24,6 +24,20 @@ A shipwreck is where treasure ends up: in the ocean, found by the curious ones w
 - Wear it everywhere you go wild.
 - Little flowers, big summers.
 
+## The feeling
+
+> Free.
+
+A big open sky where you can just breathe, just be, move and dance. Young, alive, free and colourful, **with your girlfriends**. Every photo, video and sentence should make someone feel like that.
+
+## Who it's for
+
+**Girlfriends, together.** Shipwreck Jewels is about being out there with your girls, not with your boyfriend.
+
+- Always **friends moving together**: jumping, cartwheels, handstands, dancing, holding hands, laughing, posing as a group
+- Never one person alone posing like a model or influencer
+- Matching rings are friendship rings: one for you, one for her
+
 ## Our market
 
 Our people live for:
@@ -34,18 +48,20 @@ Our people live for:
 - **Jumping off boats** (and rocks, and jetties)
 - **Being free to express yourself**
 
-Age focus: roughly 16–30, but anyone who lives like this is one of us. South Africa first: Cape Town, Garden Route, Durban and KZN coast, Gauteng weekenders heading to the water.
+Groups of girlfriends, roughly 16–30, but anyone who lives like this is one of us. South Africa first: Cape Town, Garden Route, Durban and KZN coast, Gauteng weekenders heading to the water.
 
 ## Brand pillars
 
 ### 1. Movement
 Everything is in motion: running into the water, climbing to the waterfall, dancing at sunset. We never show jewellery sitting still on a velvet pad if we can show it on a moving hand.
 
-### 2. Friends, not solo
-Shipwreck Jewels is about **being with friends**, never about being alone. Group shots, matching rings, "one for you, one for me". The best memories have more than one person in them.
+### 2. Girlfriends, not solo
+Shipwreck Jewels is about **being with your girlfriends**: never alone, and not about boyfriends. Group shots, matching rings, "one for you, one for me". The best memories have your girls in them.
 
 ### 3. Outdoors only
-**Nothing points indoors.** Mountains, waterfalls, beaches, boats, rock pools, forests, hilltops. No bedrooms, no studios, no cafés, no malls.
+**Nothing points indoors.** Outdoors *anywhere*: it doesn't have to be tropical. No bedrooms, no studios, no cafés, no malls.
+
+**Places we love:** mountains and summits, waterfalls, lakes, beaches, coastal walks, boats, paddleboards, canyons and desert arches, fields of flowers, snow and cold winter places, sunset lookouts, scooter rides down jungle and palm-lined roads.
 
 ### 4. Express yourself
 Colourful, mix-and-match, stack them how you like. There's no "right" way to wear them.
@@ -58,11 +74,16 @@ We take inspiration from the feeling, never from other brands' work. Our own pho
 | We are | We're not |
 |---|---|
 | Sun, salt, movement | Still life, indoors, studio-only |
-| A group of friends | A lonely, moody solo shot |
+| Girlfriends together | A lonely, moody solo or influencer-style shot |
+| Free, healthy, alive | Hook-up culture, boyfriends as the focus |
+| Energy from the outdoors | Alcohol or drinking |
+| Moving, playing, exploring | Obsession with food, unhealthy habits |
 | Colourful and playful | Black, gothic or "luxury-serious" |
 | Tough and practical (waterproof!) | Precious, fragile, "take it off before swimming" |
 | Proudly South African | Generic overseas dropship vibe |
 | Original | A copy of another brand |
+
+We're **not a "health" brand**, but we're 100% against unhealthiness. No drinks in hands, no party-and-hangover content, no food as the main event.
 
 ## Colours
 
@@ -98,21 +119,24 @@ To do: commission or design a final logo. Must look good tiny (Instagram profile
 
 Like a friend shouting "come in, the water's amazing!" Warm, excited, a little cheeky, always inclusive.
 
-- Short sentences. Talk to "you" and "your people".
-- Use South African flavour naturally (braai, lekker, now-now) but don't overdo it.
+- Short sentences. Talk to "you" and "your girls".
+- Use South African flavour naturally (lekker, now-now, howzit) but don't overdo it.
 - Emojis: 🌊 🌸 ☀️ ⛵ in moderation.
 - Always mention the practical stuff: waterproof, won't turn green, adjustable.
 
 ### Say this
 
 - "Jump in. It's waterproof."
-- "Matching rings for the whole crew."
-- "From the boat to the braai."
+- "Matching rings for the whole girl gang."
+- "From the boat to the summit."
+- "Big sky. Your girls. Go."
 
 ### Not this
 
 - "Elegant timeless luxury for the discerning woman."
 - "Treat yourself to some me-time." (we're about friends, not alone)
+- "Date-night ready" or anything centred on boyfriends
+- "Rosé o'clock", cocktails, "cheat day" or anything about drinking or food
 - Anything copied from another brand.
 
 ## Photography and video
@@ -120,9 +144,12 @@ Like a friend shouting "come in, the water's amazing!" Warm, excited, a little c
 **Rule #1: outdoors only.** If you can see a ceiling, reshoot.
 
 - Hands in motion: splashing, holding a paddle, gripping a boat rail, high-fiving
-- Groups of friends, faces optional; hands together showing stacked rings
+- Groups of 2–4 girlfriends moving together: jumping, cartwheels, handstands, dancing, holding hands, laughing
+- Never a single girl posing like a model or influencer
+- Big open blue skies with lots of space to breathe
+- No drinks, no food as the focus, no boyfriends in frame
 - Golden hour and bright midday sea light; turquoise water behind gold
-- Locations: beaches, rock pools, waterfalls, mountains, boats, SUP boards, hilltops at sunset
+- Locations: anywhere outdoors: beaches, rock pools, waterfalls, lakes, mountain summits, boats, SUP boards, flower fields, snow, canyons, desert, sunset lookouts
 - Video first: short vertical clips (5–15 s) for Reels/TikTok, slow-motion water
 - Product close-ups: still outdoors (on a rock, in sand, on a wet hand)
 - Never use supplier photos or other brands' photos or videos
@@ -136,6 +163,10 @@ Like a friend shouting "come in, the water's amazing!" Warm, excited, a little c
 - [ ] Ring sitting on a rock in a rock pool (product shot)
 - [ ] Waterfall hike, hand on a rock
 - [ ] Slow-mo hand dragging through water from a SUP
+- [ ] Girls doing cartwheels/handstands on a beach or grass field
+- [ ] Friends hugging at a sunset lookout, hands with rings in front
+- [ ] Lying in a flower field, hands together (top-down)
+- [ ] Paddleboards from above
 
 ## Mood board
 
@@ -145,6 +176,24 @@ Pinterest pins that capture the feeling:
 - [Summer vibes / beach trip with friends](https://za.pinterest.com/pin/653584964705771300/): summer energy, friends, holiday
 - [Tropical friends snorkelling](https://za.pinterest.com/pin/1114852082788009120/): besties in the water together
 - [Two friends on a green hillside at sunset over mountains](https://za.pinterest.com/pin/87749892736841452/): mountains, golden light, friendship
+
+### Mood board screenshots (Dec 2026)
+
+Pinterest screenshots (kept private, not published here) show:
+
+- Groups of 2–4 girls hiking or posing on mountain summits and rocks
+- Friends at waterfalls, turquoise lakes and on wooden boardwalks
+- Cartwheels and handstands on beaches and grass fields
+- Paddleboards seen from above
+- Girls riding scooters through palm-lined roads
+- Swimming together in clear mountain lakes
+- Friends hugging at sunset overlooks
+- Walking along beaches and coastal paths
+- Lying in flower fields
+- A ski-boot selfie in the snow
+- Canyons and desert arches at golden hour
+
+**Colours in the board:** big blue skies, deep greens, turquoise water, warm sunset pink and orange.
 
 Add more pins here as the board grows.
 
@@ -194,4 +243,5 @@ Add more pins here as the board grows.
 
 ## Changelog
 
+- **7 Dec 2026**: Added the feeling (free), who it's for (girlfriends together), places (outdoors anywhere, not only tropical), what we're not (hook-up culture, alcohol, food obsession, unhealthy habits) and the new mood-board notes.
 - **7 Dec 2026**: First version of the brand book.

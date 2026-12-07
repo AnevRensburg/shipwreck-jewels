@@ -22,7 +22,7 @@ Pre-launch website for **Shipwreck Jewels**: waterproof, tarnish-free 18K gold P
 - **Instagram/TikTok/Pinterest links, waitlist form:** `js/config.js`.
 - **Hero video:** see the comment at the top of the hero in `index.html`.
 
-Placeholders to replace before launch: ring names, prices and illustrations; the social grid tiles; the logo; delivery prices/times (approximate, check with each courier); returns policy.
+Ring photos: `images/rings/ring-NNN.webp` (640px, made from `supplier-photos/edited/final/`, satin recoloured). Placeholders to replace before launch: ring names and prices; the social grid tiles; the logo; delivery prices/times (approximate, check with each courier); returns policy.
 
 ## Connect the waitlist (Google Form)
 

@@ -116,6 +116,18 @@
     el.innerHTML = list.map(card).join("");
   });
 
+  // Full collection (rings page): every other photographed style
+  const styles = document.getElementById("styles");
+  if (styles) {
+    styles.innerHTML = (window.SJ_STYLES || []).map((n) => `<article class="card">
+      <div class="card__img"><img src="images/rings/ring-${n}.webp" alt="Ring style ${n}" loading="lazy" width="640" height="640"></div>
+      <div class="card__body">
+        <h3 class="card__name">Style ${n}</h3>
+        <a class="btn btn--small btn--outline" href="index.html?ring=${encodeURIComponent("Style " + n)}#waitlist">I want this one</a>
+      </div>
+    </article>`).join("");
+  }
+
   // Colour filter (rings page)
   const chips = document.getElementById("chips");
   if (chips) {
@@ -138,7 +150,10 @@
     select.innerHTML = `<option value="">Not sure yet, surprise me</option>` +
       products.map((p) => `<option>${p.name}</option>`).join("");
     const wanted = new URLSearchParams(location.search).get("ring");
-    if (wanted) select.value = wanted;
+    if (wanted) {
+      if (![...select.options].some((o) => o.value === wanted)) select.add(new Option(wanted, wanted));
+      select.value = wanted;
+    }
 
     const status = form.querySelector(".form__status");
     const gf = C.googleForm || {};

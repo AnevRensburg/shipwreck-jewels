@@ -72,83 +72,41 @@
             <li><a href="shipping.html#faq">FAQ</a></li>
           </ul></div>
         </div>
-        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · South Africa · shipwreckjewels.co.za</p>
+        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · South Africa</p>
       </div></footer>`;
   }
 
-  // Ring artwork (placeholder until real photos)
-  function ringArt(p) {
-    const petals = [0, 72, 144, 216, 288].map((a) => {
-      const r = (a - 90) * Math.PI / 180;
-      return `<circle cx="${(100 + 15 * Math.cos(r)).toFixed(1)}" cy="${(84 + 15 * Math.sin(r)).toFixed(1)}" r="13" fill="${p.petals}" stroke="#c9a24b" stroke-width="1.5"/>`;
-    }).join("");
-    const g = `g-${p.id}`;
-    return `<svg viewBox="0 0 200 200" role="img" aria-label="${p.name} ring illustration">
-      <defs><linearGradient id="${g}" x1="0" x2="1"><stop offset="0" stop-color="#a77f2e"/><stop offset=".45" stop-color="#f3d98b"/><stop offset="1" stop-color="#b58a35"/></linearGradient></defs>
-      <rect width="200" height="200" fill="${p.bg}"/>
-      <ellipse cx="100" cy="170" rx="62" ry="9" fill="rgba(11,43,54,.08)"/>
-      <ellipse cx="100" cy="122" rx="56" ry="38" fill="none" stroke="url(#${g})" stroke-width="8"/>
-      ${petals}
-      <circle cx="100" cy="84" r="9" fill="${p.centre}" stroke="#c9a24b" stroke-width="1.5"/>
-      <circle cx="96" cy="80" r="2.5" fill="#fff" opacity=".9"/>
-      <path d="M150 50l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#fff" opacity=".9"/>
-    </svg>`;
-  }
+  // Rings (data in js/products.js)
+  const rings = window.SJ_RINGS || [];
+  const label = (r) => r.name || "Style " + r.n;
 
-  const money = (n) => "R" + n.toLocaleString("en-ZA");
-
-  function card(p) {
-    const img = p.image ? `<img src="${p.image}" alt="${p.name} ring" loading="lazy" width="600" height="600">` : ringArt(p);
-    return `<article class="card" data-colour="${p.colour}">
-      <div class="card__img">${img}${p.tag ? `<span class="card__tag">${p.tag}</span>` : ""}</div>
+  function card(r) {
+    return `<article class="card">
+      <div class="card__img"><img src="images/rings/ring-${r.n}.webp" alt="${label(r)} ring" loading="lazy" width="640" height="640"></div>
       <div class="card__body">
-        <h3 class="card__name">${p.name}</h3>
-        <p class="card__meta">${p.stone} · Adjustable · 18K gold PVD</p>
-        <p class="card__price">${money(p.price)}</p>
-        <a class="btn btn--small btn--sea" href="index.html?ring=${encodeURIComponent(p.name)}#waitlist">Get first dibs</a>
+        <h3 class="card__name">${label(r)}</h3>
+        ${r.price ? `<p class="card__price">R${r.price.toLocaleString("en-ZA")}</p>` : ""}
+        <a class="btn btn--small btn--outline" href="index.html?ring=${encodeURIComponent(label(r))}#waitlist">I want this one</a>
       </div>
     </article>`;
   }
 
-  const products = window.SJ_PRODUCTS || [];
-  document.querySelectorAll("[data-products]").forEach((el) => {
-    const list = el.dataset.products === "featured" ? products.filter((p) => p.featured) : products;
+  document.querySelectorAll("[data-rings]").forEach((el) => {
+    const list = el.dataset.rings === "featured" ? rings.filter((r) => r.featured) : rings;
     el.innerHTML = list.map(card).join("");
   });
 
-  // Full collection (rings page): every other photographed style
-  const styles = document.getElementById("styles");
-  if (styles) {
-    styles.innerHTML = (window.SJ_STYLES || []).map((n) => `<article class="card">
-      <div class="card__img"><img src="images/rings/ring-${n}.webp" alt="Ring style ${n}" loading="lazy" width="640" height="640"></div>
-      <div class="card__body">
-        <h3 class="card__name">Style ${n}</h3>
-        <a class="btn btn--small btn--outline" href="index.html?ring=${encodeURIComponent("Style " + n)}#waitlist">I want this one</a>
-      </div>
-    </article>`).join("");
-  }
-
-  // Colour filter (rings page)
-  const chips = document.getElementById("chips");
-  if (chips) {
-    chips.innerHTML = (window.SJ_COLOURS || []).map((c, i) =>
-      `<button class="chip" data-colour="${c.id}" aria-pressed="${i === 0}">${c.label}</button>`).join("");
-    chips.addEventListener("click", (e) => {
-      const b = e.target.closest(".chip");
-      if (!b) return;
-      chips.querySelectorAll(".chip").forEach((c) => c.setAttribute("aria-pressed", c === b));
-      document.querySelectorAll(".card[data-colour]").forEach((c) => {
-        c.hidden = b.dataset.colour !== "all" && c.dataset.colour !== b.dataset.colour;
-      });
-    });
-  }
+  document.querySelectorAll("[data-strip]").forEach((el) => {
+    el.innerHTML = rings.filter((r) => r.featured).map((r) =>
+      `<a href="rings.html"><img src="images/rings/ring-${r.n}.webp" alt="${label(r)} ring" loading="lazy" width="640" height="640"></a>`).join("");
+  });
 
   // Waitlist form
   const form = document.getElementById("waitlist-form");
   if (form) {
     const select = form.querySelector("[name=ring]");
     select.innerHTML = `<option value="">Not sure yet, surprise me</option>` +
-      products.map((p) => `<option>${p.name}</option>`).join("");
+      rings.map((r) => `<option>${label(r)}</option>`).join("");
     const wanted = new URLSearchParams(location.search).get("ring");
     if (wanted) {
       if (![...select.options].some((o) => o.value === wanted)) select.add(new Option(wanted, wanted));

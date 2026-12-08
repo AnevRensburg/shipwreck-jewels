@@ -26,148 +26,102 @@
   <div id="site-header"></div>
 
   <main id="main">
-    <!-- HERO. Swap the SVG scene for real lifestyle video later:
-         <video class="hero__video" src="video/hero.mp4" poster="images/hero.webp" autoplay muted loop playsinline></video> -->
-    <section class="hero">
-      <div class="hero__scene" aria-hidden="true">
-        <svg viewBox="0 0 1440 900" preserveAspectRatio="xMidYMid slice">
-          <defs>
-            <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#f7a1bb"/><stop offset=".45" stop-color="#ffc7a1"/><stop offset=".62" stop-color="#ffe3b8"/>
-            </linearGradient>
-            <linearGradient id="sea" x1="0" y1="0" x2="0" y2="1">
-              <stop offset="0" stop-color="#3fb8c9"/><stop offset="1" stop-color="#0b5872"/>
-            </linearGradient>
-            <radialGradient id="sun"><stop offset="0" stop-color="#fff7d6"/><stop offset=".6" stop-color="#ffe2a8"/><stop offset="1" stop-color="#ffe2a8" stop-opacity="0"/></radialGradient>
-          </defs>
-          <rect width="1440" height="900" fill="url(#sky)"/>
-          <circle cx="980" cy="470" r="190" fill="url(#sun)"/>
-          <circle cx="980" cy="480" r="78" fill="#fff4cf"/>
-          <path d="M0 520 L160 380 L290 470 L430 300 L600 500 L700 440 L820 540 L0 560Z" fill="#6aa98a"/>
-          <path d="M0 560 L120 470 L250 530 L380 430 L520 540 L640 520 L760 560Z" fill="#2f7d5b"/>
-          <path d="M1440 500 L1330 400 L1210 480 L1130 450 L1040 540 L1440 560Z" fill="#5c9f81"/>
-          <path d="M1440 560 L1360 480 L1250 540 L1150 520 L1080 560Z" fill="#2f7d5b"/>
-          <!-- waterfall on the left cliff -->
-          <path d="M418 330 C 424 400, 412 460, 420 540" stroke="#e8fbff" stroke-width="7" fill="none" opacity=".85"/>
-          <rect y="552" width="1440" height="348" fill="url(#sea)"/>
-          <path d="M760 600 h440" stroke="#fff4cf" stroke-width="5" stroke-linecap="round" opacity=".7"/>
-          <path d="M820 630 h320" stroke="#fff4cf" stroke-width="4" stroke-linecap="round" opacity=".5"/>
-          <path d="M880 660 h200" stroke="#fff4cf" stroke-width="3" stroke-linecap="round" opacity=".4"/>
-          <!-- paddleboarders (friends) -->
-          <g fill="#0b2b36" opacity=".85">
-            <rect x="300" y="618" width="120" height="7" rx="3.5"/>
-            <circle cx="352" cy="565" r="8"/><path d="M346 575 h12 l4 42 h-20z"/><path d="M362 580 l24 -10" stroke="#0b2b36" stroke-width="3"/><path d="M386 560 v80" stroke="#0b2b36" stroke-width="3"/>
-            <rect x="450" y="640" width="120" height="7" rx="3.5"/>
-            <circle cx="510" cy="607" r="8"/><path d="M503 617 h14 l2 22 h-18z"/>
-          </g>
-          <!-- little boat -->
-          <g transform="translate(1150 585)" fill="#0b2b36" opacity=".75"><path d="M0 18 h70 l-10 12 h-50z"/><path d="M34 16 V-30 L60 12z" fill="#fff"/></g>
-          <path d="M0 760 C 240 730, 480 790, 720 760 S 1200 730, 1440 760 V900 H0Z" fill="#0e6e8c" opacity=".55"/>
-        </svg>
-      </div>
-      <div class="wrap hero__content">
-        <p class="eyebrow">Launching soon · South Africa</p>
-        <h1>Treasure for the ones who jump in.</h1>
-        <p>Waterproof, tarnish-free gold rings with little flowers of colour. Wear them paddling, swimming, hiking to the waterfall, and dancing at sunset with your girls.</p>
-        <div class="hero__ctas">
-          <a class="btn" href="#waitlist">Join the waitlist</a>
-          <a class="btn btn--ghost" href="rings.html">See the rings</a>
+    <section class="intro">
+      <div class="wrap intro__grid">
+        <div class="intro__text">
+          <p class="intro__kicker"><span class="dot"></span>Launching soon in South Africa</p>
+          <h1>Treasure for the girls who <em>jump&nbsp;in.</em></h1>
+          <p class="intro__sub">Dainty flower rings that are adjustable, 18K gold PVD and waterproof. Made for cold lakes, cartwheels on the sand and sunsets with your girls.</p>
+          <div class="intro__ctas">
+            <a class="btn" href="#waitlist">Join the waitlist</a>
+            <a class="link-arrow" href="rings.html">See the collection <span aria-hidden="true">→</span></a>
+          </div>
+        </div>
+        <div class="intro__art">
+          <!-- Placeholder scene: swap for a photo or video of friends outdoors later. -->
+          <div class="arch" aria-hidden="true">
+            <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice">
+              <defs>
+                <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#bfe6f0"/><stop offset=".55" stop-color="#ffe0d0"/><stop offset=".75" stop-color="#ffc9b0"/></linearGradient>
+                <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#3fb8c9"/><stop offset="1" stop-color="#0e6e8c"/></linearGradient>
+              </defs>
+              <rect width="400" height="520" fill="url(#s1)"/>
+              <circle cx="270" cy="300" r="46" fill="#fff4dc"/>
+              <path d="M0 330 L80 250 L140 290 L215 215 L290 300 L340 270 L400 310 V360 H0Z" fill="#7cb89a"/>
+              <path d="M0 350 L110 300 L190 340 L280 310 L400 345 V380 H0Z" fill="#2f7d5b"/>
+              <rect y="360" width="400" height="160" fill="url(#w1)"/>
+              <path d="M210 385 h120 M240 405 h70" stroke="#fff4dc" stroke-width="4" stroke-linecap="round" opacity=".7"/>
+              <g fill="#0b2b36" opacity=".8"><rect x="60" y="430" width="90" height="6" rx="3"/><circle cx="100" cy="392" r="7"/><path d="M95 400h10l3 30h-16z"/><rect x="170" y="452" width="90" height="6" rx="3"/><circle cx="215" cy="414" r="7"/><path d="M210 422h10l3 30h-16z"/></g>
+              <g transform="translate(90 90)"><path d="M0 0a26 30 0 1 1 52 0c0 17-15 26-20 36h-12C15 26 0 17 0 0z" fill="#f2678f"/><rect x="19" y="42" width="14" height="10" rx="2" fill="#c9a24b"/></g>
+            </svg>
+          </div>
+          <img class="intro__ring" src="images/rings/ring-026.webp" alt="Dainty gold ring with a pink flower" width="640" height="640">
+          <span class="sticker">waterproof, promise ✿</span>
         </div>
       </div>
     </section>
 
-    <div class="ticker" aria-hidden="true"><div class="ticker__track">
-      <span>Waterproof</span><span>Won't turn green</span><span>18K gold PVD</span><span>Adjustable fit</span><span>Salt-water proof</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span>
-      <span>Waterproof</span><span>Won't turn green</span><span>18K gold PVD</span><span>Adjustable fit</span><span>Salt-water proof</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span>
+    <div class="ticker" aria-label="Adjustable, 18K gold PVD, waterproof"><div class="ticker__track" aria-hidden="true">
+      <div class="ticker__group"><span>Adjustable</span><span>18K gold PVD</span><span>Waterproof</span><span>Won't turn green</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span></div>
+      <div class="ticker__group"><span>Adjustable</span><span>18K gold PVD</span><span>Waterproof</span><span>Won't turn green</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span></div>
     </div></div>
 
     <section class="section">
       <div class="wrap">
-        <p class="eyebrow">The launch drop</p>
-        <h2>Little flowers, big summers.</h2>
-        <p class="lead">Dainty adjustable rings in pink, lilac, sea-green and opal-look stones. One size fits most, stacks with everything, and goes straight from the boat to the summit.</p>
-        <div class="grid" data-products="featured" style="margin-top:28px"></div>
-        <p class="center" style="margin-top:32px"><a class="btn btn--outline" href="rings.html">Shop all rings</a></p>
+        <div class="row-head">
+          <h2>Little flowers, <em>big summers.</em></h2>
+          <a class="link-arrow" href="rings.html">Full collection <span aria-hidden="true">→</span></a>
+        </div>
+        <div class="strip" data-strip></div>
       </div>
     </section>
 
-    <section class="section" style="padding-top:0">
+    <section class="section statement">
       <div class="wrap">
-        <div class="tiles">
-          <!-- Replace each tile background with a lifestyle photo/video of friends wearing the rings. -->
-          <div class="tile tile--jump"><span class="tile__label">Jump in</span><h3>Off the boat, into the blue.</h3><p>Salt water and chlorine don't scare it.</p></div>
-          <div class="tile tile--paddle"><span class="tile__label">Head out</span><h3>Mountains, waterfalls, trails.</h3><p>Stainless steel underneath, so it keeps up.</p></div>
-          <div class="tile tile--sunset"><span class="tile__label">Stay out</span><h3>Golden hour with your girls.</h3><p>Matching rings for the whole girl gang.</p></div>
-        </div>
-      </div>
-    </section>
-
-    <section class="section" style="background:#fff">
-      <div class="wrap split">
-        <div>
-          <p class="eyebrow">Why it doesn't turn green</p>
-          <h2>Built for the water, not the jewellery box.</h2>
-          <p class="lead">Every ring is stainless steel with an 18K gold PVD coating, a vacuum-bonded layer that's far tougher than normal gold plating.</p>
-          <ul class="ticks">
-            <li>Swim, surf, shower and sweat in it</li>
-            <li>Tarnish-free: no green fingers</li>
-            <li>Hypoallergenic stainless steel base</li>
-            <li>Adjustable band, so it fits most fingers</li>
-          </ul>
-          <a class="btn btn--sea" href="shipping.html#care">How to care for your ring</a>
-        </div>
-        <div style="border-radius:24px;overflow:hidden;aspect-ratio:1" aria-hidden="true">
-          <!-- Placeholder nature scene; replace with a photo of friends outdoors (rings as a quiet detail). -->
-          <svg viewBox="0 0 400 400" preserveAspectRatio="xMidYMid slice" style="width:100%;height:100%">
-            <defs><linearGradient id="dusk" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#0e6e8c"/><stop offset=".6" stop-color="#3fb8c9"/><stop offset="1" stop-color="#fcdde6"/></linearGradient></defs>
-            <rect width="400" height="400" fill="url(#dusk)"/>
-            <circle cx="300" cy="80" r="34" fill="#fff8ef"/><circle cx="314" cy="72" r="30" fill="#0e6e8c" opacity=".9"/>
-            <g transform="translate(110 120)"><path d="M0 0a34 38 0 1 1 68 0c0 22-20 34-26 46h-16C20 34 0 22 0 0z" fill="#f2678f"/><path d="M34-38v84M12-26c6 20 10 46 14 72M56-26c-6 20-10 46-14 72" stroke="#fcdde6" stroke-width="3" fill="none"/><rect x="25" y="54" width="18" height="14" rx="3" fill="#c9a24b"/></g>
-            <path d="M0 300 L90 220 L160 270 L250 190 L330 260 L400 230 V400 H0Z" fill="#6aa98a"/>
-            <path d="M0 340 L120 290 L220 330 L320 300 L400 320 V400 H0Z" fill="#2f7d5b"/>
-            <g fill="#fff8ef"><circle cx="60" cy="60" r="1.5"/><circle cx="200" cy="40" r="1.2"/><circle cx="240" cy="110" r="1.4"/><circle cx="30" cy="150" r="1"/></g>
-          </svg>
-        </div>
+        <p>Jump off the boat. Swim the <span class="c-blue">cold lake</span>. Cartwheel down the <span class="c-pink">beach</span>. Climb to the <span class="c-green">waterfall</span>. Your ring comes too: stainless steel under 18K gold PVD, so salt water, chlorine and sunscreen don't scare it.</p>
+        <a class="link-arrow" href="shipping.html#care">How it stays waterproof <span aria-hidden="true">→</span></a>
       </div>
     </section>
 
     <section class="section">
-      <div class="wrap center">
-        <p class="eyebrow">#ShipwreckJewels</p>
-        <h2>Big sky. Your girls. Go.</h2>
-        <p class="lead">Tag us in your sunsets, summits, cartwheels and waterfall hikes. Your photos could land here.</p>
-        <!-- Placeholder tiles: replace with real Instagram/TikTok posts. -->
-        <div class="ugc" style="margin-top:28px">
-          <div style="background:linear-gradient(160deg,#3fb8c9,#0e6e8c)">Boat day</div>
-          <div style="background:linear-gradient(160deg,#ffc48a,#f2678f)">Golden hour</div>
-          <div style="background:linear-gradient(160deg,#a8d8b9,#2f7d5b)">Waterfall hike</div>
-          <div style="background:linear-gradient(160deg,#fcdde6,#f2678f)">Ring stack</div>
-          <div style="background:linear-gradient(160deg,#cdeef2,#3fb8c9)">Cartwheels</div>
-          <div style="background:linear-gradient(160deg,#6aa98a,#0e6e8c)">Summit day</div>
+      <div class="wrap">
+        <h2 class="center">Wherever you go <em>wild.</em></h2>
+        <div class="places">
+          <figure>
+            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice"><rect width="300" height="380" fill="#d6eef6"/><circle cx="220" cy="80" r="26" fill="#fff"/><path d="M0 260 L90 120 L150 200 L210 110 L300 240 V380 H0Z" fill="#8fb7c9"/><path d="M90 120 L115 160 L100 155 L80 170 L70 150Z M210 110 L235 150 L215 145 L195 160 L190 140Z" fill="#fff"/><path d="M0 300 C 100 270, 200 320, 300 290 V380 H0Z" fill="#fff"/></svg></div>
+            <figcaption>Mountains &amp; snow</figcaption>
+          </figure>
+          <figure>
+            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice"><rect width="300" height="380" fill="#dff1e6"/><path d="M0 0 H110 V260 H0Z M190 0 H300 V260 H190Z" fill="#2f7d5b"/><path d="M110 40 H190 V280 H110Z" fill="#e9fbff"/><path d="M125 60 V270 M150 50 V275 M175 60 V270" stroke="#bfe6f0" stroke-width="5"/><ellipse cx="150" cy="300" rx="170" ry="40" fill="#3fb8c9"/><rect y="300" width="300" height="80" fill="#3fb8c9"/></svg></div>
+            <figcaption>Lakes &amp; waterfalls</figcaption>
+          </figure>
+          <figure>
+            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice"><rect width="300" height="380" fill="#ffd9cf"/><circle cx="150" cy="220" r="60" fill="#ffb199"/><circle cx="150" cy="220" r="38" fill="#fff1d6"/><rect y="240" width="300" height="140" fill="#f2678f" opacity=".55"/><path d="M60 270 h180 M100 295 h100 M130 318 h40" stroke="#fff1d6" stroke-width="5" stroke-linecap="round"/></svg></div>
+            <figcaption>Sea &amp; sunsets</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
     <section class="section" id="waitlist">
-      <div class="wrap">
-        <div class="waitlist">
-          <p class="eyebrow" style="color:#fcdde6">First dibs</p>
-          <h2>Join the waitlist.</h2>
-          <p>We're bringing in a small first drop. Sign up and you'll hear about it before anyone else, plus a launch-day treat.</p>
-          <form class="form" id="waitlist-form">
-            <label for="wl-email">Email</label>
-            <input id="wl-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
-            <label for="wl-name">First name</label>
-            <input id="wl-name" name="name" type="text" autocomplete="given-name" placeholder="Optional">
-            <label for="wl-ring">Which ring are you eyeing?</label>
-            <select id="wl-ring" name="ring"></select>
-            <label for="wl-area">Where are you?</label>
-            <input id="wl-area" name="area" type="text" placeholder="e.g. Cape Town, Durban (optional)">
-            <button class="btn" type="submit">Count me in</button>
-            <p class="form__status" role="status" aria-live="polite"></p>
-            <p class="form__note">South Africa only for now. We only email about Shipwreck Jewels, and you can unsubscribe any time.</p>
-          </form>
+      <div class="wrap signup">
+        <div>
+          <h2>Get first <em>dibs.</em></h2>
+          <p class="lead">We're bringing in a small first drop. Join the waitlist to hear before anyone else, plus a launch-day treat.</p>
         </div>
+        <form class="form" id="waitlist-form">
+          <label for="wl-email">Email</label>
+          <input id="wl-email" name="email" type="email" required autocomplete="email" placeholder="you@example.com">
+          <label for="wl-name">First name</label>
+          <input id="wl-name" name="name" type="text" autocomplete="given-name" placeholder="Optional">
+          <label for="wl-ring">Which ring are you eyeing?</label>
+          <select id="wl-ring" name="ring"></select>
+          <label for="wl-area">Where are you?</label>
+          <input id="wl-area" name="area" type="text" placeholder="e.g. Cape Town, Durban (optional)">
+          <button class="btn" type="submit">Count me in</button>
+          <p class="form__status" role="status" aria-live="polite"></p>
+          <p class="form__note">South Africa only for now. We only email about Shipwreck Jewels, and you can unsubscribe any time.</p>
+        </form>
       </div>
     </section>
   </main>

@@ -10,15 +10,15 @@ Pre-launch website for **Shipwreck Jewels**: waterproof, tarnish-free 18K gold P
 
 | File | What |
 |---|---|
-| `index.html` | Home: hero, featured rings, waterproof explainer, social grid, waitlist form |
-| `rings.html` | All rings with colour filter |
+| `index.html` | Home: intro, featured rings strip, statement, places, waitlist form |
+| `rings.html` | The full collection (all rings) |
 | `shipping.html` | Delivery options (PUDO, Paxi, Pargo, Courier Guy), ring care, FAQ |
 | `brand.html` | Brand book, rendered from **`brand/brand.md`** |
 
 ## Everyday edits
 
 - **Brand book:** edit `brand/brand.md` (on GitHub: open the file → pencil icon → *Commit changes*). New `## Heading` = new section in the side menu. The page's "Edit this brand book" button goes straight there.
-- **Rings, prices, names:** `js/products.js`. To use a real photo, put it in `images/rings/` and add `image: "images/rings/name.webp"` to that ring. `featured: true` shows it on the home page.
+- **Ring names and prices:** `js/products.js`, one line per ring: fill in `name` and `price` (rand). Empty name shows "Style NNN"; price 0 hides the price. `featured: true` puts it in the home-page strip. Delete a line to remove a ring.
 - **Instagram/TikTok/Pinterest links, waitlist form:** `js/config.js`.
 - **Hero video:** see the comment at the top of the hero in `index.html`.
 

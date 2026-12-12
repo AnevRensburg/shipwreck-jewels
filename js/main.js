@@ -84,7 +84,7 @@
   const FILTERS = [
     ["Shape", { flower: "Flowers", butterfly: "Butterflies", leaves: "Leaves & vines", heart: "Hearts", bow: "Bows",
       moon: "Moons", star: "Stars", crown: "Crowns" }],
-    ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap", twisted: "Twisted band" }],
+    ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap" }],
     ["Colour", { pink: "Pink", purple: "Purple & lilac", blue: "Blue", green: "Green", clear: "Clear & white",
       rainbow: "Rainbow", red: "Red", yellow: "Yellow" }]
   ];

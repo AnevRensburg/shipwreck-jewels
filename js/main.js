@@ -80,9 +80,22 @@
   const rings = window.SJ_RINGS || [];
   const label = (r) => r.name || "Style " + r.n;
 
+  // Hidden ring attributes (tags in js/products.js) and how the filters name them.
+  const FILTERS = [
+    ["Shape", { flower: "Flowers", butterfly: "Butterflies", leaves: "Leaves & vines", heart: "Hearts", bow: "Bows",
+      moon: "Moons", star: "Stars", sea: "Sea life", crown: "Crowns", gem: "Statement gem" }],
+    ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap", twisted: "Twisted band", eternity: "Full band" }],
+    ["Colour", { pink: "Pink", purple: "Purple & lilac", blue: "Blue", green: "Green", clear: "Clear & white",
+      opal: "Opal", rainbow: "Rainbow", red: "Red", yellow: "Yellow" }]
+  ];
+  const tagLabel = (t) => { for (const [, opts] of FILTERS) if (opts[t]) return opts[t]; return t; };
+
   function card(r) {
-    return `<article class="card">
-      <div class="card__img"><img src="images/rings/ring-${r.n}.webp" alt="${label(r)} ring" loading="lazy" width="640" height="640"></div>
+    const tags = r.tags || [];
+    const debug = C.showTagsOnHover && tags.length
+      ? `<div class="card__tags" aria-hidden="true">${tags.map((t) => `<span>${tagLabel(t)}</span>`).join("")}</div>` : "";
+    return `<article class="card" data-n="${r.n}">
+      <div class="card__img"><img src="images/rings/ring-${r.n}.webp" alt="${label(r)} ring" loading="lazy" width="640" height="640">${debug}</div>
       <div class="card__body">
         <h3 class="card__name">${label(r)}</h3>
         ${r.price ? `<p class="card__price">R${r.price.toLocaleString("en-ZA")}</p>` : ""}
@@ -95,6 +108,64 @@
     const list = el.dataset.rings === "featured" ? rings.filter((r) => r.featured) : rings;
     el.innerHTML = list.map(card).join("");
   });
+
+  // Rings page: search + filters (OR within a group, AND across groups)
+  const filterBox = document.getElementById("filters");
+  if (filterBox) {
+    const grid = document.querySelector("[data-rings]");
+    const cards = [...grid.querySelectorAll(".card")];
+    const byN = Object.fromEntries(rings.map((r) => [r.n, r]));
+    const search = document.getElementById("ring-search");
+    const count = document.querySelector(".shop__count");
+    const clear = document.querySelector(".shop__clear");
+    const empty = document.querySelector(".shop__empty");
+    const toggle = document.querySelector(".filters-toggle");
+
+    filterBox.innerHTML = FILTERS.map(([title, opts]) => {
+      const items = Object.entries(opts)
+        .map(([key, name]) => [key, name, rings.filter((r) => (r.tags || []).includes(key)).length])
+        .filter(([, , n]) => n > 0)
+        .map(([key, name, n]) => `<label class="filters__opt"><input type="checkbox" value="${key}" data-group="${title}"> ${name} <span>${n}</span></label>`)
+        .join("");
+      return `<fieldset class="filters__group"><legend>${title}</legend>${items}</fieldset>`;
+    }).join("");
+
+    const haystack = (r) => [label(r), ...(r.tags || []), ...(r.tags || []).map(tagLabel)].join(" ").toLowerCase();
+
+    function apply() {
+      const chosen = {};
+      filterBox.querySelectorAll("input:checked").forEach((i) => (chosen[i.dataset.group] ||= []).push(i.value));
+      const words = search.value.toLowerCase().split(/\s+/).filter(Boolean);
+      let shown = 0;
+      cards.forEach((c) => {
+        const r = byN[c.dataset.n], tags = r.tags || [], hay = haystack(r);
+        const ok = Object.values(chosen).every((keys) => keys.some((k) => tags.includes(k))) &&
+          words.every((w) => hay.includes(w));
+        c.hidden = !ok; if (ok) shown++;
+      });
+      const active = Object.keys(chosen).length > 0 || words.length > 0;
+      count.textContent = `${shown} ${shown === 1 ? "ring" : "rings"}`;
+      clear.hidden = !active;
+      empty.hidden = shown > 0;
+    }
+
+    filterBox.addEventListener("change", apply);
+    search.addEventListener("input", apply);
+    clear.addEventListener("click", () => {
+      filterBox.querySelectorAll("input:checked").forEach((i) => (i.checked = false));
+      search.value = ""; apply();
+    });
+    toggle.addEventListener("click", () => {
+      const open = filterBox.classList.toggle("open");
+      toggle.setAttribute("aria-expanded", open);
+    });
+    // Phones have no hover: tap the photo to see the test attributes.
+    grid.addEventListener("click", (e) => {
+      const img = e.target.closest(".card__img");
+      if (img && img.querySelector(".card__tags")) img.classList.toggle("show-tags");
+    });
+    apply();
+  }
 
   document.querySelectorAll("[data-strip]").forEach((el) => {
     el.innerHTML = rings.filter((r) => r.featured).map((r) =>

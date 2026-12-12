@@ -15,6 +15,9 @@ window.SJ_CONFIG = {
     area: ""          // "entry.444444444"
   },
 
+  // Testing: hovering a ring card shows its hidden filter attributes. Set to false before launch.
+  showTagsOnHover: true,
+
   // Used for the "Edit this brand book" link on brand.html.
   repo: "AnevRensburg/shipwreck-jewels",
   branch: "main"

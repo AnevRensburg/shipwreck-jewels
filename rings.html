@@ -28,9 +28,23 @@
       </div>
     </section>
 
-    <section class="section" style="padding-top:8px">
+    <section class="shop">
       <div class="wrap">
-        <div class="grid" data-rings="all"></div>
+        <div class="shop__search">
+          <input type="search" id="ring-search" placeholder="Search rings: butterfly, pink, moon…" aria-label="Search rings" autocomplete="off">
+        </div>
+        <div class="shop__layout">
+          <aside class="filters" id="filters" aria-label="Filter rings"></aside>
+          <div class="shop__results">
+            <div class="shop__bar">
+              <button type="button" class="filters-toggle" aria-controls="filters" aria-expanded="false">Filters</button>
+              <p class="shop__count" aria-live="polite"></p>
+              <button type="button" class="shop__clear" hidden>Clear all</button>
+            </div>
+            <div class="grid grid--shop" data-rings="all"></div>
+            <p class="shop__empty" hidden>No rings match those filters. Try removing one.</p>
+          </div>
+        </div>
       </div>
     </section>
   </main>

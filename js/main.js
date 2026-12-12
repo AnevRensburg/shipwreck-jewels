@@ -86,7 +86,7 @@
       moon: "Moons", star: "Stars", sea: "Sea life", crown: "Crowns", gem: "Statement gem" }],
     ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap", twisted: "Twisted band", eternity: "Full band" }],
     ["Colour", { pink: "Pink", purple: "Purple & lilac", blue: "Blue", green: "Green", clear: "Clear & white",
-      opal: "Opal", rainbow: "Rainbow", red: "Red", yellow: "Yellow" }]
+      rainbow: "Rainbow", red: "Red", yellow: "Yellow" }]
   ];
   const tagLabel = (t) => { for (const [, opts] of FILTERS) if (opts[t]) return opts[t]; return t; };
 

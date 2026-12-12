@@ -238,7 +238,7 @@ Add more pins here as the board grows.
 
 - Stainless steel with **18K gold PVD** plating
 - **Waterproof and tarnish-free**
-- Cubic zirconia flower designs: **pink, lilac, opal-look, green, blue**, colourful mixes
+- Cubic zirconia flower designs: **pink, lilac, white, green, blue**, colourful mixes
 - **Adjustable** open band (fits most fingers)
 - Target price: **R129–R199**
 

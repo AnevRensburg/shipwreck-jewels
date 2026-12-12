@@ -98,6 +98,20 @@
   ];
   const tagLabel = (t) => { for (const [, opts] of FILTERS) if (opts[t]) return opts[t]; return t; };
 
+  // Picked rings travel in the page address (?rings=001,036), so nothing is stored in the browser.
+  const params = new URLSearchParams(location.search);
+  const byNum = Object.fromEntries(rings.map((r) => [r.n, r]));
+  const picked = new Set((params.get("rings") || "").split(",").filter((n) => byNum[n]));
+  const legacy = params.get("ring");
+  if (legacy) { const r = rings.find((x) => label(x) === legacy); if (r) picked.add(r.n); }
+  const pickedQuery = () => (picked.size ? `?rings=${[...picked].join(",")}` : "");
+  const onPicksChange = [];
+  function setPicked(n, on) {
+    if (on) picked.add(n); else picked.delete(n);
+    history.replaceState(null, "", location.pathname + pickedQuery() + location.hash);
+    onPicksChange.forEach((fn) => fn());
+  }
+
   function card(r) {
     const tags = r.tags || [];
     const debug = C.showTagsOnHover && tags.length
@@ -107,7 +121,7 @@
       <div class="card__body">
         <h3 class="card__name">${label(r)}</h3>
         ${r.price ? `<p class="card__price">R${r.price.toLocaleString("en-ZA")}</p>` : ""}
-        <a class="btn btn--small btn--outline" href="index.html?ring=${encodeURIComponent(label(r))}#waitlist">I want this one</a>
+        <button type="button" class="btn btn--small btn--outline card__pick" data-pick="${r.n}" aria-pressed="false">I want this one</button>
       </div>
     </article>`;
   }
@@ -116,6 +130,32 @@
     const list = el.dataset.rings === "featured" ? rings.filter((r) => r.featured) : rings;
     el.innerHTML = list.map(card).join("");
   });
+
+  // "I want this one" adds a ring to the picks; a bar shows the count and links to the waitlist.
+  const pickButtons = () => document.querySelectorAll("[data-pick]");
+  if (pickButtons().length) {
+    const hasForm = !!document.getElementById("waitlist-form");
+    const bar = document.createElement("div");
+    bar.className = "pickbar";
+    bar.innerHTML = `<p class="pickbar__count" aria-live="polite"></p><a class="btn pickbar__go" href="#">Join the waitlist →</a>`;
+    document.body.appendChild(bar);
+    const syncPicks = () => {
+      pickButtons().forEach((b) => {
+        const on = picked.has(b.dataset.pick);
+        b.setAttribute("aria-pressed", on);
+        b.textContent = on ? "✓ Added, tap to remove" : "I want this one";
+      });
+      bar.hidden = picked.size === 0;
+      bar.querySelector(".pickbar__count").textContent = `${picked.size} ${picked.size === 1 ? "ring" : "rings"} picked`;
+      bar.querySelector(".pickbar__go").href = hasForm ? "#waitlist" : `index.html${pickedQuery()}#waitlist`;
+    };
+    document.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-pick]");
+      if (b) setPicked(b.dataset.pick, !picked.has(b.dataset.pick));
+    });
+    onPicksChange.push(syncPicks);
+    syncPicks();
+  }
 
   // Rings page: search + filters (OR within a group, AND across groups)
   const filterBox = document.getElementById("filters");
@@ -183,35 +223,69 @@
   // Waitlist form
   const form = document.getElementById("waitlist-form");
   if (form) {
-    const select = form.querySelector("[name=ring]");
-    select.innerHTML = `<option value="">Not sure yet, surprise me</option>` +
-      rings.map((r) => `<option>${label(r)}</option>`).join("");
-    const wanted = new URLSearchParams(location.search).get("ring");
-    if (wanted) {
-      if (![...select.options].some((o) => o.value === wanted)) select.add(new Option(wanted, wanted));
-      select.value = wanted;
+    // We only collect what we need: no town/area field.
+    const area = form.querySelector("[name=area]");
+    if (area) {
+      form.querySelector(`label[for="${area.id}"]`)?.remove();
+      (area.closest(".field") || area).remove();
     }
+
+    // The ring dropdown becomes "add a ring"; picked rings show as a removable list above it.
+    const select = form.querySelector("[name=ring]");
+    const selectLabel = form.querySelector(`label[for="${select.id}"]`);
+    if (selectLabel) selectLabel.textContent = "Add a ring";
+    const fillSelect = () => {
+      select.innerHTML = `<option value="">Choose a ring to add…</option>` +
+        rings.filter((r) => !picked.has(r.n)).map((r) => `<option value="${r.n}">${label(r)}</option>`).join("");
+    };
+    const picks = document.createElement("div");
+    picks.className = "field picks";
+    picks.innerHTML = `<p class="picks__label" id="picks-label">Rings you want</p>
+      <ul class="picks__list" aria-labelledby="picks-label"></ul>
+      <a class="picks__more" href="rings.html">Browse all rings to add more →</a>`;
+    (select.closest(".field") || selectLabel || select).before(picks);
+    const list = picks.querySelector(".picks__list");
+    const renderPicks = () => {
+      list.innerHTML = picked.size
+        ? [...picked].map((n) => `<li>${label(byNum[n])} <button type="button" data-unpick="${n}" aria-label="Remove ${label(byNum[n])}">×</button></li>`).join("")
+        : `<li class="picks__none">None yet. Add some below, or leave it empty and we'll surprise you.</li>`;
+      picks.querySelector(".picks__more").href = `rings.html${pickedQuery()}`;
+      fillSelect();
+    };
+    select.addEventListener("change", () => { if (select.value) setPicked(select.value, true); });
+    list.addEventListener("click", (e) => {
+      const b = e.target.closest("[data-unpick]");
+      if (b) setPicked(b.dataset.unpick, false);
+    });
+    onPicksChange.push(renderPicks);
+    renderPicks();
 
     const status = form.querySelector(".form__status");
     const gf = C.googleForm || {};
     form.addEventListener("submit", async (e) => {
       e.preventDefault();
       const data = Object.fromEntries(new FormData(form));
-      if (!gf.action || !gf.email) {
-        status.textContent = "Almost there! Our sign-up list opens very soon. Follow along on Instagram and TikTok in the meantime.";
-        console.warn("Waitlist: set googleForm in js/config.js (see README).");
+      const contact = (data.contact || "").trim();
+      if (!contact) { status.textContent = "Please tell us how to reach you: email, cell number or Instagram."; form.querySelector("[name=contact]").focus(); return; }
+      if (!data.consent) { status.textContent = "Please tick the box so we're allowed to contact you."; form.querySelector("[name=consent]").focus(); return; }
+      if (!gf.action || !gf.contact) {
+        status.textContent = "Almost there! Our sign-up list opens very soon. Follow along on Instagram in the meantime.";
         return;
       }
+      const ringNames = [...picked].map((n) => label(byNum[n]));
       const body = new FormData();
-      body.append(gf.email, data.contact);
-      if (gf.name) body.append(gf.name, data.name || "");
-      if (gf.ring) body.append(gf.ring, data.ring || "");
-      if (gf.area) body.append(gf.area, data.area || "");
+      body.append(gf.contact, contact);
+      body.append(gf.rings, ringNames.length ? ringNames.join(", ") : "Not sure yet, surprise me");
+      if (gf.name) body.append(gf.name, (data.name || "").trim());
+      if (gf.consent) body.append(gf.consent, gf.consentValue);
       status.textContent = "Sending…";
       try {
         // Google Forms doesn't allow reading the reply (no-cors), so success is assumed.
         await fetch(gf.action, { method: "POST", mode: "no-cors", body });
         form.reset();
+        [...picked].forEach((n) => picked.delete(n));
+        history.replaceState(null, "", location.pathname + location.hash);
+        onPicksChange.forEach((fn) => fn());
         status.textContent = "You're on the list! 🌊 We'll be in touch before the launch drop goes live.";
       } catch {
         status.textContent = "Hmm, that didn't send. Please check your connection and try again.";

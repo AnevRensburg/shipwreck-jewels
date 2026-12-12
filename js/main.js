@@ -83,8 +83,8 @@
   // Hidden ring attributes (tags in js/products.js) and how the filters name them.
   const FILTERS = [
     ["Shape", { flower: "Flowers", butterfly: "Butterflies", leaves: "Leaves & vines", heart: "Hearts", bow: "Bows",
-      moon: "Moons", star: "Stars", sea: "Sea life", crown: "Crowns", gem: "Statement gem" }],
-    ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap", twisted: "Twisted band", eternity: "Full band" }],
+      moon: "Moons", star: "Stars", crown: "Crowns" }],
+    ["Style", { dangle: "Dangling charm", double: "Two bands", open: "Open wrap", twisted: "Twisted band" }],
     ["Colour", { pink: "Pink", purple: "Purple & lilac", blue: "Blue", green: "Green", clear: "Clear & white",
       rainbow: "Rainbow", red: "Red", yellow: "Yellow" }]
   ];

@@ -4,8 +4,8 @@
 //   price    = price in rand, e.g. 149; left at 0, no price is shown
 //   featured = shown on the home page
 //   tags     = hidden attributes used by the rings page filters (not shown to shoppers)
-//              shapes: flower butterfly leaves heart bow moon star sea crown gem
-//              style:  dangle double open twisted eternity
+//              shapes: flower butterfly leaves heart bow moon star crown
+//              style:  dangle double open twisted
 //              colour: pink purple blue green clear rainbow red yellow
 // To remove a ring from the site, delete its line.
 window.SJ_RINGS = [
@@ -21,9 +21,9 @@ window.SJ_RINGS = [
   { n: "010", name: "Morning Dew", price: 160, tags: ["flower", "double", "purple", "clear"] },
   { n: "011", name: "Rainforest", price: 160, tags: ["leaves", "open", "blue", "green", "clear"] },
   { n: "012", name: "Blush Flutter", price: 160, tags: ["butterfly", "pink", "purple"] },
-  { n: "013", name: "Ripple", price: 160, tags: ["eternity", "purple", "clear"] },
-  { n: "014", name: "Prism", price: 160, tags: ["gem", "rainbow", "clear"] },
-  { n: "015", name: "Amethyst Dream", price: 160, tags: ["gem", "purple", "pink"] },
+  { n: "013", name: "Ripple", price: 160, tags: ["purple", "clear"] },
+  { n: "014", name: "Prism", price: 160, tags: ["rainbow", "clear"] },
+  { n: "015", name: "Amethyst Dream", price: 160, tags: ["heart", "purple", "pink"] },
   { n: "016", name: "Lavender Twig", price: 160, tags: ["leaves", "open", "purple", "pink"] },
   { n: "017", name: "Flower Crown", price: 160, tags: ["flower", "pink", "clear"], featured: true },
   { n: "018", name: "Swinging Blooms", price: 160, tags: ["flower", "dangle", "purple", "pink", "clear"] },
@@ -33,7 +33,7 @@ window.SJ_RINGS = [
   { n: "022", name: "Midnight Flutter", price: 160, tags: ["moon", "star", "butterfly", "rainbow", "blue", "purple"] },
   { n: "023", name: "Sunset Hearts", price: 160, tags: ["heart", "dangle", "pink", "green", "clear"] },
   { n: "024", name: "Butterfly Kiss", price: 160, tags: ["butterfly", "flower", "purple", "pink"] },
-  { n: "025", name: "Ribbon Swing", price: 160, tags: ["bow", "dangle", "double", "purple"] },
+  { n: "025", name: "Ribbon Swing", price: 160, tags: ["bow", "double", "purple"] },
   { n: "026", name: "Lucky Clover", price: 160, tags: ["flower", "dangle", "pink", "clear"], featured: true },
   { n: "027", name: "Seafoam Blossom", price: 160, tags: ["flower", "leaves", "open", "pink", "clear", "green"] },
   { n: "028", name: "Jungle Path", price: 160, tags: ["leaves", "butterfly", "open", "green", "purple", "pink"] },
@@ -44,7 +44,7 @@ window.SJ_RINGS = [
   { n: "033", name: "Flutter By", price: 160, tags: ["butterfly", "dangle", "pink", "purple"] },
   { n: "034", name: "Raindrop Flower", price: 160, tags: ["flower", "dangle", "clear", "purple"] },
   { n: "035", name: "Violet Swirl", price: 160, tags: ["flower", "open", "purple", "clear"] },
-  { n: "036", name: "Shipwreck Starfish", price: 160, tags: ["sea", "red", "blue", "clear"] },
+  { n: "036", name: "Shipwreck Starfish", price: 160, tags: ["red", "blue", "clear"] },
   { n: "037", name: "Ice Garden", price: 160, tags: ["butterfly", "flower", "open", "clear"] },
   { n: "038", name: "Frost Butterfly", price: 160, tags: ["butterfly", "leaves", "clear"] },
   { n: "039", name: "Cloud Flowers", price: 160, tags: ["flower", "leaves", "open", "blue"] },
@@ -62,15 +62,15 @@ window.SJ_RINGS = [
   { n: "052", name: "Bluish Daisy", price: 160, tags: ["flower", "double", "blue", "clear"] },
   { n: "053", name: "Bluebell", price: 160, tags: ["flower", "open", "blue"] },
   { n: "054", name: "Blushing Bloom", price: 160, tags: ["flower", "pink"] },
-  { n: "055", name: "Rope Swing", price: 160, tags: ["twisted", "pink"] },
+  { n: "055", name: "Rope Swing", price: 160, tags: ["pink"] },
   { n: "056", name: "Pink Willow Branch", price: 160, tags: ["leaves", "open", "pink", "clear"], featured: true },
-  { n: "057", name: "Mint Wings", price: 160, tags: ["butterfly", "twisted", "green", "clear"] },
+  { n: "057", name: "Mint Wings", price: 160, tags: ["butterfly", "green", "clear"] },
   { n: "058", name: "Girls' Trip", price: 160, tags: ["heart", "dangle", "pink"] },
   { n: "059", name: "Something Blue", price: 160, tags: ["bow", "blue", "clear"] },
   { n: "060", name: "Ribbon on Rope", price: 160, tags: ["bow", "twisted", "clear"] },
   { n: "062", name: "Sky Band", price: 160, tags: ["flower", "double", "blue", "clear"] },
   { n: "063", name: "Petal Crown", price: 160, tags: ["flower", "purple", "pink", "clear"] },
-  { n: "064", name: "Sunset Wave", price: 160, tags: ["heart", "double", "pink", "purple"] },
+  { n: "064", name: "Sunset Wave", price: 160, tags: ["heart", "pink", "purple"] },
   { n: "065", name: "Spring Garland", price: 160, tags: ["leaves", "flower", "pink", "clear"] },
   { n: "066", name: "Peony", price: 160, tags: ["flower", "bow", "pink", "clear"] },
   { n: "067", name: "Prism Wings", price: 160, tags: ["butterfly", "rainbow", "pink"] },

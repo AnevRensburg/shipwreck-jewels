@@ -70,9 +70,16 @@
             <li><a href="shipping.html">Shipping</a></li>
             <li><a href="shipping.html#care">Ring care</a></li>
             <li><a href="shipping.html#faq">FAQ</a></li>
+            <li><a href="returns.html">Returns &amp; refunds</a></li>
+            <li><a href="contact.html">Contact us</a></li>
+          </ul></div>
+          <div><h3>Legal</h3><ul>
+            <li><a href="terms.html">Terms &amp; conditions</a></li>
+            <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="accessibility.html">Accessibility</a></li>
           </ul></div>
         </div>
-        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · South Africa</p>
+        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · Ané Janse van Rensburg (sole proprietor) · Durbanville, South Africa</p>
       </div></footer>`;
   }
 
@@ -195,7 +202,7 @@
         return;
       }
       const body = new FormData();
-      body.append(gf.email, data.email);
+      body.append(gf.email, data.contact);
       if (gf.name) body.append(gf.name, data.name || "");
       if (gf.ring) body.append(gf.ring, data.ring || "");
       if (gf.area) body.append(gf.area, data.area || "");
@@ -204,7 +211,7 @@
         // Google Forms doesn't allow reading the reply (no-cors), so success is assumed.
         await fetch(gf.action, { method: "POST", mode: "no-cors", body });
         form.reset();
-        status.textContent = "You're on the list! 🌊 We'll email you before the launch drop goes live.";
+        status.textContent = "You're on the list! 🌊 We'll be in touch before the launch drop goes live.";
       } catch {
         status.textContent = "Hmm, that didn't send. Please check your connection and try again.";
       }

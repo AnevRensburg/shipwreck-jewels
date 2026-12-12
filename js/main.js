@@ -12,9 +12,9 @@
       <circle r="2.6" fill="#fff6c8"/></g></svg>`;
 
   const ICONS = {
-    instagram: '<svg viewBox="0 0 24 24"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.2 16 1.1C14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.5 3.8 2.7S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.3 15.5 4.4 12.5 4.4 11s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 3.5C7.9 3 10.9 3.1 12.3 3.1s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.8z"/></svg>',
-    tiktok: '<svg viewBox="0 0 24 24"><path d="M16.6 1h-3.7v15a3.2 3.2 0 1 1-2.3-3.1V9.1a7 7 0 1 0 6 6.9V8.4a8.6 8.6 0 0 0 5 1.6V6.3a5 5 0 0 1-5-5.3z"/></svg>',
-    pinterest: '<svg viewBox="0 0 24 24"><path d="M12 1a11 11 0 0 0-4 21.2c-.1-.9-.2-2.2 0-3.2l1.3-5.5s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7l.1.4-.3 1.4c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.7-7.2 7.9-7.2 4.1 0 7.3 2.9 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.4-.6-2.7-1.4l-.8 2.8c-.3 1.1-1 2.4-1.5 3.2A11 11 0 1 0 12 1z"/></svg>'
+    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.2 16 1.1C14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.5 3.8 2.7S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.3 15.5 4.4 12.5 4.4 11s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 3.5C7.9 3 10.9 3.1 12.3 3.1s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.8z"/></svg>',
+    tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.6 1h-3.7v15a3.2 3.2 0 1 1-2.3-3.1V9.1a7 7 0 1 0 6 6.9V8.4a8.6 8.6 0 0 0 5 1.6V6.3a5 5 0 0 1-5-5.3z"/></svg>',
+    pinterest: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1a11 11 0 0 0-4 21.2c-.1-.9-.2-2.2 0-3.2l1.3-5.5s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7l.1.4-.3 1.4c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.7-7.2 7.9-7.2 4.1 0 7.3 2.9 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.4-.6-2.7-1.4l-.8 2.8c-.3 1.1-1 2.4-1.5 3.2A11 11 0 1 0 12 1z"/></svg>'
   };
   const social = (k) => C[k] || "index.html#waitlist";
 
@@ -55,7 +55,7 @@
         <div class="footer-grid">
           <div>
             <a class="logo" href="index.html" style="color:#fff">${LOGO}<span>Shipwreck <em>Jewels</em></span></a>
-            <p style="margin-top:14px;max-width:36ch">Waterproof, tarnish-free rings for sunsets, salt water and jumping off boats with your favourite people. Made for South Africa.</p>
+            <p style="margin-top:14px;max-width:36ch">Waterproof, tarnish-resistant rings for sunsets, salt water and jumping off boats with your favourite people. Made for South Africa.</p>
             <div class="socials">
               <a href="${social("instagram")}" aria-label="Instagram">${ICONS.instagram}</a>
               <a href="${social("tiktok")}" aria-label="TikTok">${ICONS.tiktok}</a>
@@ -76,6 +76,7 @@
           <div><h3>Legal</h3><ul>
             <li><a href="terms.html">Terms &amp; conditions</a></li>
             <li><a href="privacy.html">Privacy policy</a></li>
+            <li><a href="cookies.html">Cookie policy</a></li>
             <li><a href="accessibility.html">Accessibility</a></li>
           </ul></div>
         </div>

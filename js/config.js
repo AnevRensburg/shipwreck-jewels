@@ -1,7 +1,7 @@
 // Site settings — edit these, no other code changes needed.
 window.SJ_CONFIG = {
   // Social links: leave "" until the accounts exist (links then point to the waitlist).
-  instagram: "",   // e.g. "https://www.instagram.com/shipwreckjewels"
+  instagram: "https://www.instagram.com/shipwreckjewels/",
   tiktok: "",      // e.g. "https://www.tiktok.com/@shipwreckjewels"
   pinterest: "",
 

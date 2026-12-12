@@ -75,7 +75,7 @@ window.SJ_RINGS = [
   { n: "066", name: "Peony", price: 160, tags: ["flower", "bow", "pink", "clear"] },
   { n: "067", name: "Prism Wings", price: 160, tags: ["butterfly", "rainbow", "pink"] },
   { n: "068", name: "Frangipani", price: 160, tags: ["flower", "open", "pink"] },
-  { n: "069", name: "After the Rain", price: 160, tags: ["butterfly", "double", "pink", "clear"], featured: true },
+  { n: "069", name: "After the Rain", price: 160, tags: ["double", "pink", "clear"], featured: true },
   { n: "070", name: "Moonlight Vine", price: 160, tags: ["leaves", "flower", "open", "clear", "purple", "pink"] },
   { n: "071", name: "Rosy Bow", price: 160, tags: ["heart", "bow", "pink"] },
   { n: "072", name: "Buttercup", price: 160, tags: ["flower", "pink", "yellow", "green"] },

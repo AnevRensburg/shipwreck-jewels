@@ -89,7 +89,7 @@ window.SJ_RINGS = [
   { n: "084", name: "Starfish Moon", price: 160 },
   { n: "086", name: "Twisted Violets", price: 160 },
   { n: "087", name: "Wild Meadow", price: 160 },
-  { n: "088", name: "", price: 160 },
+  { n: "088", name: "Sailor's Heart", price: 160 },
   { n: "093", name: "Blush Wings", price: 160 },
   { n: "094", name: "Pink Sail", price: 160 },
   { n: "095", name: "Ocean Crown", price: 160 }

@@ -24,37 +24,18 @@
   <div id="site-header"></div>
 
   <main id="main">
-    <section class="intro">
-      <div class="wrap intro__grid">
-        <div class="intro__text">
-          <p class="intro__kicker"><span class="dot"></span>Launching soon in South Africa</p>
-          <h1>Treasure for the girls who <em>jump&nbsp;in.</em></h1>
-          <p class="intro__sub">Dainty flower rings in 18K gold PVD, waterproof and mostly adjustable. Made for cold lakes, cartwheels on the sand and sunsets with your girls.</p>
-          <div class="intro__ctas">
-            <a class="btn" href="#waitlist">Join the waitlist</a>
-            <a class="link-arrow" href="rings.html">See the collection <span aria-hidden="true">→</span></a>
-          </div>
-        </div>
-        <div class="intro__art">
-          <!-- Placeholder scene: swap for a photo or video of friends outdoors later. -->
-          <div class="arch" aria-hidden="true">
-            <svg viewBox="0 0 400 520" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false">
-              <defs>
-                <linearGradient id="s1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#cbe8f6"/><stop offset=".55" stop-color="#fde3cf"/><stop offset=".75" stop-color="#f9c49a"/></linearGradient>
-                <linearGradient id="w1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#22b3b0"/><stop offset="1" stop-color="#1f6f8b"/></linearGradient>
-              </defs>
-              <rect width="400" height="520" fill="url(#s1)"/>
-              <circle cx="270" cy="300" r="46" fill="#fff4dc"/>
-              <path d="M0 330 L80 250 L140 290 L215 215 L290 300 L340 270 L400 310 V360 H0Z" fill="#7fc4a8"/>
-              <path d="M0 350 L110 300 L190 340 L280 310 L400 345 V380 H0Z" fill="#2f9c7e"/>
-              <rect y="360" width="400" height="160" fill="url(#w1)"/>
-              <path d="M210 385 h120 M240 405 h70" stroke="#fff4dc" stroke-width="4" stroke-linecap="round" opacity=".7"/>
-              <g fill="#0f2b3a" opacity=".8"><rect x="60" y="430" width="90" height="6" rx="3"/><circle cx="100" cy="392" r="7"/><path d="M95 400h10l3 30h-16z"/><rect x="170" y="452" width="90" height="6" rx="3"/><circle cx="215" cy="414" r="7"/><path d="M210 422h10l3 30h-16z"/></g>
-              <g transform="translate(90 90)"><path d="M0 0a26 30 0 1 1 52 0c0 17-15 26-20 36h-12C15 26 0 17 0 0z" fill="#f07f92"/><rect x="19" y="42" width="14" height="10" rx="2" fill="#c9a24a"/></g>
-            </svg>
-          </div>
-          <img class="intro__ring" src="images/rings/ring-026.webp" alt="Dainty gold ring with a pink flower" width="640" height="640">
-          <span class="sticker">waterproof, promise ✿</span>
+    <section class="orbit" aria-labelledby="orbit-title">
+      <h1 id="orbit-title" class="sr-only">Shipwreck Jewels: waterproof gold flower rings</h1>
+      <p class="orbit__hint" id="orbit-hint">Tap a ring to see it up close</p>
+      <div class="orbit__stage" data-orbit aria-label="Rings. Use the arrow keys to spin."></div>
+      <div class="orbit__info" data-orbit-info hidden>
+        <button type="button" class="orbit__close" data-orbit-close aria-label="Close and keep spinning">×</button>
+        <h2 class="orbit__name"></h2>
+        <p class="orbit__price"></p>
+        <ul class="orbit__traits"></ul>
+        <div class="orbit__actions">
+          <button type="button" class="btn orbit__pick" data-pick="">I want this one</button>
+          <a class="link-arrow" href="rings.html">See all the rings <span aria-hidden="true">→</span></a>
         </div>
       </div>
     </section>
@@ -63,43 +44,6 @@
       <div class="ticker__group"><span>Dainty flower designs</span><span>18K gold PVD</span><span>Waterproof</span><span>Made for water</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span></div>
       <div class="ticker__group"><span>Dainty flower designs</span><span>18K gold PVD</span><span>Waterproof</span><span>Made for water</span><span>Made for your girls</span><span>Sun, moon, snow, sea</span></div>
     </div></div>
-
-    <section class="section">
-      <div class="wrap">
-        <div class="row-head">
-          <h2>Little flowers, <em>big summers.</em></h2>
-          <a class="link-arrow" href="rings.html">Full collection <span aria-hidden="true">→</span></a>
-        </div>
-        <div class="strip" data-strip></div>
-      </div>
-    </section>
-
-    <section class="section statement">
-      <div class="wrap">
-        <p>Jump off the boat. Swim the <span class="c-blue">cold lake</span>. Cartwheel down the <span class="c-pink">beach</span>. Climb to the <span class="c-green">waterfall</span>. Your ring comes too: stainless steel with an 18K gold PVD finish, made to be worn in the water.</p>
-        <a class="link-arrow" href="shipping.html#care">How it stays waterproof <span aria-hidden="true">→</span></a>
-      </div>
-    </section>
-
-    <section class="section">
-      <div class="wrap">
-        <h2 class="center">Wherever you go <em>wild.</em></h2>
-        <div class="places">
-          <figure>
-            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="300" height="380" fill="#d8eefa"/><circle cx="220" cy="80" r="26" fill="#fff"/><path d="M0 260 L90 120 L150 200 L210 110 L300 240 V380 H0Z" fill="#4f9cc0"/><path d="M90 120 L115 160 L100 155 L80 170 L70 150Z M210 110 L235 150 L215 145 L195 160 L190 140Z" fill="#fff"/><path d="M0 300 C 100 270, 200 320, 300 290 V380 H0Z" fill="#fff"/></svg></div>
-            <figcaption>Mountains &amp; snow</figcaption>
-          </figure>
-          <figure>
-            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="300" height="380" fill="#dff2ea"/><path d="M0 0 H110 V260 H0Z M190 0 H300 V260 H190Z" fill="#2f9c7e"/><path d="M110 40 H190 V280 H110Z" fill="#e9fbff"/><path d="M125 60 V270 M150 50 V275 M175 60 V270" stroke="#cbe8f6" stroke-width="5"/><ellipse cx="150" cy="300" rx="170" ry="40" fill="#22b3b0"/><rect y="300" width="300" height="80" fill="#22b3b0"/></svg></div>
-            <figcaption>Lakes &amp; waterfalls</figcaption>
-          </figure>
-          <figure>
-            <div class="arch arch--small" aria-hidden="true"><svg viewBox="0 0 300 380" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false"><rect width="300" height="380" fill="#fde0d2"/><circle cx="150" cy="220" r="60" fill="#f4a15d"/><circle cx="150" cy="220" r="38" fill="#fff1d6"/><rect y="240" width="300" height="140" fill="#f07f92" opacity=".55"/><path d="M60 270 h180 M100 295 h100 M130 318 h40" stroke="#fff1d6" stroke-width="5" stroke-linecap="round"/></svg></div>
-            <figcaption>Sea &amp; sunsets</figcaption>
-          </figure>
-        </div>
-      </div>
-    </section>
 
     <section class="section" id="waitlist">
       <div class="wrap signup">
@@ -110,10 +54,9 @@
         <form class="form" id="waitlist-form">
           <label for="wl-contact">How can we reach you?</label>
           <input id="wl-contact" name="contact" type="text" required autocomplete="email" placeholder="Email, cell number or @instagram">
-          <label for="wl-name">First name</label>
-          <input id="wl-name" name="name" type="text" autocomplete="given-name" placeholder="Optional">
-          <label for="wl-ring">Which ring are you eyeing?</label>
-          <select id="wl-ring" name="ring"></select>
+          <label for="wl-name">Name</label>
+          <input id="wl-name" name="name" type="text" autocomplete="name" placeholder="Optional">
+          <div class="field" data-picks></div>
           <label for="wl-area">Where are you?</label>
           <input id="wl-area" name="area" type="text" placeholder="e.g. Cape Town, Durban (optional)">
           <label class="form__check"><input type="checkbox" name="consent" required> <span>Yes, contact me about the Shipwreck Jewels launch. I've read the <a href="privacy.html">Privacy Policy</a>.</span></label>

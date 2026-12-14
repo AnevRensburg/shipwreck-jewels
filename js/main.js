@@ -12,9 +12,7 @@
       <circle r="2.6" fill="#fff6c8"/></g></svg>`;
 
   const ICONS = {
-    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.2 16 1.1C14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.5 3.8 2.7S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.3 15.5 4.4 12.5 4.4 11s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 3.5C7.9 3 10.9 3.1 12.3 3.1s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.8z"/></svg>',
-    tiktok: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M16.6 1h-3.7v15a3.2 3.2 0 1 1-2.3-3.1V9.1a7 7 0 1 0 6 6.9V8.4a8.6 8.6 0 0 0 5 1.6V6.3a5 5 0 0 1-5-5.3z"/></svg>',
-    pinterest: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 1a11 11 0 0 0-4 21.2c-.1-.9-.2-2.2 0-3.2l1.3-5.5s-.3-.7-.3-1.7c0-1.6.9-2.8 2.1-2.8 1 0 1.5.7 1.5 1.6 0 1-.6 2.5-1 3.9-.3 1.2.6 2.2 1.8 2.2 2.1 0 3.8-2.2 3.8-5.5 0-2.9-2.1-4.9-5-4.9-3.4 0-5.4 2.6-5.4 5.2 0 1 .4 2.1.9 2.7l.1.4-.3 1.4c-.1.2-.2.3-.4.2-1.5-.7-2.4-2.9-2.4-4.6 0-3.8 2.7-7.2 7.9-7.2 4.1 0 7.3 2.9 7.3 6.9 0 4.1-2.6 7.4-6.2 7.4-1.2 0-2.4-.6-2.7-1.4l-.8 2.8c-.3 1.1-1 2.4-1.5 3.2A11 11 0 1 0 12 1z"/></svg>'
+    instagram: '<svg viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7a5 5 0 1 0 0 10 5 5 0 0 0 0-10zm0 8.2a3.2 3.2 0 1 1 0-6.4 3.2 3.2 0 0 1 0 6.4zM17.3 5.5a1.2 1.2 0 1 0 0 2.4 1.2 1.2 0 0 0 0-2.4zM21.9 7c-.1-1.6-.4-3-1.6-4.2S17.6 1.2 16 1.1C14.4 1 9.6 1 8 1.1 6.4 1.2 5 1.5 3.8 2.7S2.2 5.4 2.1 7C2 8.6 2 13.4 2.1 15c.1 1.6.4 3 1.6 4.2s2.6 1.5 4.3 1.6c1.6.1 6.4.1 8 0 1.6-.1 3-.4 4.2-1.6s1.5-2.6 1.6-4.2c.1-1.6.1-6.4.1-8zm-2.1 9.8a3.3 3.3 0 0 1-1.8 1.8c-1.3.5-4.3.4-5.7.4s-4.4.1-5.7-.4a3.3 3.3 0 0 1-1.8-1.8C4.3 15.5 4.4 12.5 4.4 11s-.1-4.4.4-5.7A3.3 3.3 0 0 1 6.6 3.5C7.9 3 10.9 3.1 12.3 3.1s4.4-.1 5.7.4a3.3 3.3 0 0 1 1.8 1.8c.5 1.3.4 4.3.4 5.7s.1 4.4-.4 5.8z"/></svg>'
   };
   const social = (k) => C[k] || "index.html#waitlist";
 
@@ -55,11 +53,9 @@
         <div class="footer-grid">
           <div>
             <a class="logo" href="index.html" style="color:#fff">${LOGO}<span>Shipwreck <em>Jewels</em></span></a>
-            <p style="margin-top:14px;max-width:36ch">Waterproof, tarnish-resistant rings for sunsets, salt water and jumping off boats with your favourite people. Made for South Africa.</p>
+            <p style="margin-top:14px;max-width:36ch">Waterproof, tarnish-resistant gold flower rings. Made for South Africa.</p>
             <div class="socials">
               <a href="${social("instagram")}" aria-label="Instagram">${ICONS.instagram}</a>
-              <a href="${social("tiktok")}" aria-label="TikTok">${ICONS.tiktok}</a>
-              <a href="${social("pinterest")}" aria-label="Pinterest">${ICONS.pinterest}</a>
             </div>
           </div>
           <div><h3>Shop</h3><ul>
@@ -80,7 +76,7 @@
             <li><a href="accessibility.html">Accessibility</a></li>
           </ul></div>
         </div>
-        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels · Ané Janse van Rensburg (sole proprietor) · Durbanville, South Africa</p>
+        <p class="copyright">© ${new Date().getFullYear()} Shipwreck Jewels, South Africa · <a href="contact.html">Business details</a></p>
       </div></footer>`;
   }
 
@@ -130,6 +126,152 @@
     const list = el.dataset.rings === "featured" ? rings.filter((r) => r.featured) : rings;
     el.innerHTML = list.map(card).join("");
   });
+
+  // Home page: "Our most popular" rings (js/products.js) on a tilted oval that spins clockwise. The bottom of
+  // the oval is closest (biggest). Tapping a ring spins it to the front and shows what makes it different.
+  const orbit = document.querySelector("[data-orbit]");
+  if (orbit) {
+    const TURN = Math.PI * 2;
+    const SPEED = TURN / 55;                 // one full turn every 55 seconds
+    const byN = Object.fromEntries(rings.map((r) => [r.n, r]));
+    const list = (window.SJ_POPULAR || []).map((code) => {
+      const [n, colour] = code.split(":");
+      return byN[n] && { r: byN[n], img: colour ? `images/rings/popular/ring-${n}-${colour}.webp` : `images/rings/ring-${n}.webp` };
+    }).filter(Boolean);
+
+    orbit.innerHTML = `<p class="orbit__title" aria-hidden="true">Our most popular</p>` + list.map(({ r, img }, i) =>
+      `<button type="button" class="orbit__ring" data-i="${i}" aria-label="${label(r)}, R${r.price}">
+        <img src="${img}" alt="" width="640" height="640" draggable="false"></button>`).join("");
+    const els = [...orbit.querySelectorAll(".orbit__ring")];
+    const title = orbit.querySelector(".orbit__title");
+    const COUNT = els.length, step = TURN / COUNT;
+    const info = document.querySelector("[data-orbit-info]");
+    const hint = document.getElementById("orbit-hint");
+    const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
+
+    const startAt = Math.max(0, list.findIndex(({ r }) => r.n === window.SJ_POPULAR_START));
+    let base = -startAt * step, size = 200, rx = 400, ry = 120, cx = 0, cy = 0, minS = 0.4;
+    let active = -1, tween = null, last = 0;
+    const scaleAt = (a) => minS + (1 - minS) * (Math.cos(a) + 1) / 2;
+
+    // Spacing: rings sit at equal steps of "u", and u → angle is stretched so the gap along the oval
+    // grows with ring size: roomier at the front, tighter at the back, no bunching at the sides.
+    const SPREAD = 1.1;
+    const N = 720, U = new Float64Array(N + 1);
+    function buildSpacing() {
+      U[0] = 0;
+      for (let k = 1; k <= N; k++) {
+        const a = (k - 0.5) / N * TURN - Math.PI;        // table runs from -π (back) through 0 (front) to π
+        const len = Math.hypot(rx * Math.cos(a), ry * Math.sin(a));
+        U[k] = U[k - 1] + len / Math.pow(scaleAt(a), SPREAD);
+      }
+      const total = U[N], mid = U[N / 2];
+      for (let k = 0; k <= N; k++) U[k] = (U[k] - mid) / total * TURN;   // u = 0 at the front
+    }
+    function angleOf(u) {
+      u = ((u + Math.PI) % TURN + TURN) % TURN - Math.PI;           // wrap to [-π, π)
+      let lo = 0, hi = N;
+      while (hi - lo > 1) { const m = (lo + hi) >> 1; if (U[m] <= u) lo = m; else hi = m; }
+      const f = (u - U[lo]) / (U[hi] - U[lo] || 1);
+      return (lo + f) / N * TURN - Math.PI;
+    }
+
+    function measure() {
+      const w = orbit.clientWidth, phone = w < 600;
+      size = Math.round(Math.min(230, Math.max(phone ? 112 : 124, w * 0.2)));
+      minS = phone ? 0.5 : 0.4;
+      rx = Math.min(w / 2 - size * 0.42, 520);
+      ry = Math.max(56, rx * (phone ? 0.6 : 0.3));
+      const back = size * minS;
+      orbit.style.height = Math.round(ry * 2 + size / 2 + back / 2 + 28) + "px";
+      cx = w / 2; cy = back / 2 + 10 + ry;
+      orbit.style.setProperty("--size", size + "px");
+      title.style.top = Math.round(cy - ry * 0.18) + "px";
+      title.style.maxWidth = Math.round(rx * 1.3) + "px";
+      buildSpacing();
+    }
+
+    function draw() {
+      els.forEach((el, i) => {
+        const a = angleOf(base + i * step), t = (Math.cos(a) + 1) / 2;   // t = 1 at the front, 0 at the back
+        el.style.transform = `translate(${cx + rx * Math.sin(a) - size / 2}px, ${cy + ry * Math.cos(a) - size / 2}px) scale(${scaleAt(a)})`;
+        el.style.zIndex = Math.round(t * 1000);
+        el.style.opacity = (0.5 + 0.5 * t).toFixed(3);
+      });
+    }
+
+    const ease = (x) => 1 - Math.pow(1 - x, 3);
+    let hover = false;
+    function frame(now) {
+      const dt = last ? Math.min(0.05, (now - last) / 1000) : 0;
+      last = now;
+      if (tween) {
+        const p = Math.min(1, (now - tween.start) / tween.ms);
+        base = tween.from + (tween.to - tween.from) * ease(p);
+        if (p === 1) tween = null;
+      } else if (active < 0 && !still && !hover) {
+        base -= SPEED * dt;                  // decreasing angle = clockwise on screen
+      }
+      draw();
+      requestAnimationFrame(frame);
+    }
+
+    function show(i) {
+      const r = list[i].r;
+      active = i;
+      els.forEach((el, j) => el.classList.toggle("is-active", j === i));
+      // Spin the shortest way round until ring i sits at the front.
+      let to = -i * step;
+      to += Math.round((base - to) / TURN) * TURN;
+      const ms = still ? 1 : Math.min(1500, 500 + Math.abs(to - base) * 380);
+      tween = { from: base, to, start: performance.now(), ms };
+
+      const tags = r.tags || [];
+      const traits = FILTERS.map(([name, opts]) => [name, tags.filter((t) => opts[t]).map((t) => opts[t])])
+        .filter(([, v]) => v.length)
+        .map(([name, v]) => `<li><span>${name}</span>${v.join(", ")}</li>`);
+      traits.push("<li><span>Finish</span>18K gold PVD, waterproof</li>");
+      info.querySelector(".orbit__name").textContent = label(r);
+      info.querySelector(".orbit__price").textContent = r.price ? `R${r.price.toLocaleString("en-ZA")}` : "";
+      info.querySelector(".orbit__traits").innerHTML = traits.join("");
+      info.querySelector("[data-pick]").dataset.pick = r.n;
+      info.hidden = false; hint.hidden = true;
+      onPicksChange.forEach((fn) => fn());
+    }
+
+    function close() {
+      active = -1;
+      els.forEach((el) => el.classList.remove("is-active"));
+      info.hidden = true; hint.hidden = false;
+    }
+
+    // The ring nearest the front, for the arrow keys.
+    const front = () => ((Math.round(-base / step) % COUNT) + COUNT) % COUNT;
+    // Rings move, so remember the one under the finger/mouse when it goes down; if it slides away before
+    // release, the click lands on the stage instead and still picks the right ring.
+    let pressed = null;
+    orbit.addEventListener("pointerdown", (e) => { pressed = e.target.closest(".orbit__ring"); });
+    orbit.addEventListener("click", (e) => {
+      const b = e.target.closest(".orbit__ring") || pressed;
+      pressed = null;
+      if (b) show(+b.dataset.i);
+    });
+    // Hold still only while the mouse is on a ring itself (not the space around it).
+    orbit.addEventListener("pointerover", (e) => { if (e.pointerType === "mouse") hover = !!e.target.closest(".orbit__ring"); });
+    orbit.addEventListener("pointerout", (e) => { hover = !!e.relatedTarget?.closest?.(".orbit__ring"); });
+    orbit.addEventListener("keydown", (e) => {
+      if (e.key !== "ArrowLeft" && e.key !== "ArrowRight") return;
+      e.preventDefault();
+      const from = active >= 0 ? active : front();
+      const i = (from + (e.key === "ArrowRight" ? 1 : COUNT - 1)) % COUNT;
+      show(i); els[i].focus({ preventScroll: true });
+    });
+    info.querySelector("[data-orbit-close]").addEventListener("click", close);
+
+    measure(); draw();
+    addEventListener("resize", () => { measure(); draw(); });
+    requestAnimationFrame(frame);
+  }
 
   // "I want this one" adds a ring to the picks; a bar shows the count and links to the waitlist.
   const pickButtons = () => document.querySelectorAll("[data-pick]");
@@ -230,29 +372,22 @@
       (area.closest(".field") || area).remove();
     }
 
-    // The ring dropdown becomes "add a ring"; picked rings show as a removable list above it.
-    const select = form.querySelector("[name=ring]");
-    const selectLabel = form.querySelector(`label[for="${select.id}"]`);
-    if (selectLabel) selectLabel.textContent = "Add a ring";
-    const fillSelect = () => {
-      select.innerHTML = `<option value="">Choose a ring to add…</option>` +
-        rings.filter((r) => !picked.has(r.n)).map((r) => `<option value="${r.n}">${label(r)}</option>`).join("");
-    };
-    const picks = document.createElement("div");
-    picks.className = "field picks";
+    // Picked rings show as a removable list; a pink button goes to the rings page to pick (more).
+    const ARROW = `<svg class="picks__arrow" viewBox="0 0 28 12" aria-hidden="true" focusable="false"><path d="M1 6h25M21 1l5 5-5 5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const picks = form.querySelector("[data-picks]");
+    picks.classList.add("picks");
     picks.innerHTML = `<p class="picks__label" id="picks-label">Rings you want</p>
       <ul class="picks__list" aria-labelledby="picks-label"></ul>
-      <a class="picks__more" href="rings.html">Browse all rings to add more →</a>`;
-    (select.closest(".field") || selectLabel || select).before(picks);
+      <a class="btn btn--small picks__more" href="rings.html"><span></span>${ARROW}</a>`;
     const list = picks.querySelector(".picks__list");
     const renderPicks = () => {
       list.innerHTML = picked.size
         ? [...picked].map((n) => `<li>${label(byNum[n])} <button type="button" data-unpick="${n}" aria-label="Remove ${label(byNum[n])}">×</button></li>`).join("")
-        : `<li class="picks__none">None yet. Add some below, or leave it empty and we'll surprise you.</li>`;
-      picks.querySelector(".picks__more").href = `rings.html${pickedQuery()}`;
-      fillSelect();
+        : `<li class="picks__none">None yet. Pick some, or leave it empty and we'll surprise you.</li>`;
+      const more = picks.querySelector(".picks__more");
+      more.href = `rings.html${pickedQuery()}`;
+      more.querySelector("span").textContent = picked.size ? "Continue browsing" : "Select rings";
     };
-    select.addEventListener("change", () => { if (select.value) setPicked(select.value, true); });
     list.addEventListener("click", (e) => {
       const b = e.target.closest("[data-unpick]");
       if (b) setPicked(b.dataset.unpick, false);

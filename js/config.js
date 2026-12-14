@@ -2,8 +2,6 @@
 window.SJ_CONFIG = {
   // Social links: leave "" until the accounts exist (links then point to the waitlist).
   instagram: "https://www.instagram.com/shipwreckjewels/",
-  tiktok: "",      // e.g. "https://www.tiktok.com/@shipwreckjewels"
-  pinterest: "",
 
   // Waitlist → Google Form "Shipwreck Jewels waitlist" (in Ané's Google Drive).
   // action: the form's .../formResponse URL; the entry.* IDs are the form's question IDs.

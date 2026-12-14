@@ -98,3 +98,19 @@ window.SJ_RINGS = [
   { n: "094", name: "Pink Sail", price: 160, tags: ["heart", "dangle", "pink"] },
   { n: "095", name: "Ocean Crown", price: 160, tags: ["flower", "crown", "blue"] }
 ];
+
+// HOME PAGE OVAL: "Our most popular", 20 rings in a pink → green → blue pattern.
+// Ranked from the Facebook Marketplace listings on 13 Dec 2026 (most messages first, then most clicks):
+//   039 Blue Opal Flower 3 messages, 295 clicks · 080 Gold Heart Flower 1 msg, 23 · 074 Pink Bow 1 msg, 16 ·
+//   036 Starfish and Shell 1 msg, 8 · 027 Opal Flower Branch 22 · 084 Lilac Star and Moon 19 · 004 Gold Moon Charm 16 ·
+//   033 Pink Butterfly Charm 15 · 055 Pink Heart Rope 14 · 019 Turquoise Flower Wrap 14 · 025 Gold Bow Double Band 11 ·
+//   075 Gold Star Charm 11 · 034 Lilac Flower Teardrop 11 · 046 Iridescent Butterfly 10 · 020 Lilac Butterfly Opal 10 ·
+//   072 Pink Butterfly Garden 10 · 009 Blue Daisy Double Band 8 · 068 Pink Flower Wrap 6 · 079 Blue Flower Butterfly 5 ·
+//   037 Sparkly Flower and Butterfly 5
+// ":sage" = use the green-background photo in images/rings/popular/ (only 2 of the top 20 were on green).
+// The first ring in SJ_POPULAR_START starts at the front.
+window.SJ_POPULAR = [
+  "084", "020", "039", "004", "079", "080", "019", "009:sage", "074", "025",
+  "068:sage", "036", "075", "055:sage", "027", "034", "037:sage", "033", "046", "072:sage"
+];
+window.SJ_POPULAR_START = "039";
